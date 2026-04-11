@@ -1,0 +1,32 @@
+{
+	"api": {
+		"errors": {
+			"FullnameRequired": "Full name is required",
+			"FullnameMinLength": "Full name must be at least 2 characters long",
+			"FullnameMaxLength": "Full name must be less than 100 characters",
+			"EmailAlreadyExists": "Email already exists",
+			"EmailRequired": "Email is required",
+			"ValidEmailFormat": "Please provide a valid email address",
+			"PasswordRequired": "Password is required",
+			"PasswordMinLength": "Password must be at least 6 characters long",
+			"PasswordStrength": "Password must include uppercase, lowercase, number, and special character",
+			"ConfirmPasswordRequired": "Confirm password is required",
+			"PasswordConfirmationDoesNotMatch": "Passwords do not match",
+			"GenderRequired": "Gender is required",
+			"InvalidGender": "Invalid gender selection",
+			"MobileRequired": "Mobile number is required",
+			"InvalidMobileNumber": "Please provide a valid mobile number",
+			"InvalidEmailOrPassword": "Invalid email or password",
+			"AccountNotActivated": "Your account is not activated yet. Please wait for activation or contact support.",
+			"AuthenticationFailed": "Authentication failed. Please login again.",
+			"SomethingWrong": "Something went wrong"
+		},
+		"msg": {
+			"RegistrationFailed": "Registration failed",
+			"UserRegisteredSuccessfully": "User registered successfully",
+			"EmailAlreadyExists": "Email already exists",
+			"LoginSuccessful": "Login successful",
+			"LoginFailed": "Login failed"
+		}
+	}
+}
