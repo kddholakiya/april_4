@@ -14,7 +14,7 @@ export default class CronService {
    async activateUsersAfter15Minutes() {
     try {
       const currentTime = await getUniversalEpochTime();
-      const fifteenMinutesAgo = currentTime - (2 * 60);
+      const fifteenMinutesAgo = currentTime - (15 * 60);
       const usersToActivate = await Users.findAll({ where: { status: false, createdAt: { [Op.lte]: fifteenMinutesAgo } } });
       if (usersToActivate.length > 0) {
         const userIds = usersToActivate.map(user => user.userId);
